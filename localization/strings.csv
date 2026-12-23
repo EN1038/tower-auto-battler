@@ -1,0 +1,457 @@
+keys,en,th
+UI_GAME_TITLE,Tower Auto-Battler,Tower Auto-Battler
+UI_DEMO_TAG,Free Demo,เดโมฟรี
+UI_PLAY,Play,เล่น
+UI_CONTINUE,Continue,ไปต่อ
+UI_SETTINGS,Settings,ตั้งค่า
+UI_LANGUAGE,Language,ภาษา
+UI_LANG_TH,ไทย,ไทย
+UI_LANG_EN,English,English
+UI_META_TREE,Shard Tree,ต้นไม้ Shard
+UI_HERO_SELECT,Choose Your Hero,เลือกฮีโร่
+UI_LOCKED,Locked,ยังไม่ปลดล็อก
+UI_UNLOCK,Unlock,ปลดล็อก
+UI_SHARDS,Soul Shards,เศษวิญญาณ
+UI_RESET_PROGRESS,Reset Progress,ล้างความคืบหน้า
+UI_RESET_CONFIRM,Press again to confirm reset,กดอีกครั้งเพื่อยืนยันการล้าง
+UI_QUIT,Quit,ออกจากเกม
+UI_FLOOR,Floor,ชั้น
+UI_GOLD,Gold,ทอง
+UI_REROLL,Reroll,สุ่มใหม่
+UI_FREE,Free,ฟรี
+UI_PLAY_AGAIN,Play Again,เล่นอีกครั้ง
+UI_COPY_SUMMARY,Copy Run Summary,คัดลอกสรุปรอบ
+UI_COPIED,Copied,คัดลอกแล้ว
+UI_DOOR_NORMAL,Normal Door,ประตูปกติ
+UI_DOOR_HARD,Hard Door,ประตูยาก
+UI_REWARD_DRAFT,Draft a Skill,ดราฟต์สกิล
+UI_REWARD_HEAL,Recover 30% Max HP,ฟื้นฟู 30% ของ Max HP
+UI_REPLACE,Replace,แทนที่
+UI_DISCARD_GOLD,Discard for {n} Gold,ทิ้งรับ {n} ทอง
+UI_SHOP,Floor 5 Shop,ร้านค้าชั้น 5
+UI_BOSS_INTEL_FULL,Full Boss Intel,ข้อมูลบอสครบชุด
+UI_GO_FLOOR_6,Go to Floor 6,ไปชั้น 6
+UI_CAMP,Camp,แคมป์
+UI_CAMP_UPGRADE,Upgrade Skill +1 Level,อัปเกรดสกิล +1 เลเวล
+UI_CAMP_SABOTAGE,Sabotage Boss Slot,แทรกแซงช่องบอส
+UI_CAMP_HEAL,Recover HP,ฟื้นฟู HP
+UI_GO_FLOOR_8,Go to Floor 8,ไปชั้น 8
+UI_SABOTAGE_NEED_REVEAL,Reveal at least 1 boss slot first,ต้องเปิดช่องบอสอย่างน้อย 1 ช่องก่อน
+INTENT_GUARD,Guard,ตั้งการ์ด
+INTENT_HEAVY,Heavy,ชาร์จตีหนัก
+INTENT_STRIKE,Strike,โจมตีปกติ
+INTENT_HEX,Hex,ร่ายพิษ/คำสาป
+ROLE_BREAKER,Breaker,ทุบ
+ROLE_COUNTER,Counter,สวน
+ROLE_FAST,Fast,ไว
+ROLE_STANDARD,Standard,ปกติ
+CLASH_SHATTER,SHATTER!,SHATTER! ทุบโล่แตก
+CLASH_DEFLECT,DEFLECT!,DEFLECT! สะท้อนสวน
+CLASH_INTERRUPT,INTERRUPT!,INTERRUPT! ขัดร่าย
+CLASH_COUNTERED,★ Counter!,★ แก้ทาง!
+CLASH_OPPONENT,Front,ตัวหน้าสุด
+BOSS_SLOT_SABOTAGED,[Sabotaged],[ถูกตัดกำลัง]
+BOSS_BAR_HIDDEN,Floor 10 Boss: ???,บอสชั้น 10: ???
+STATUS_POISON,Poison,พิษ
+STATUS_SHIELD,Shield,โล่
+STATUS_THORNS,Thorns,หนาม
+STATUS_ARMOR_BREAK,Armor Break,เจาะเกราะ
+STATUS_MARK,Marked,หมายหัว
+STATUS_CURSE,Curse,คำสาป
+STATUS_WEAKENED,Weakened,อ่อนแรง
+STATUS_STUN,Stunned,มึนงง
+SUDDEN_DEATH,Enraged!,คลั่ง!
+HERO_KNIGHT_NAME,Knight Trainee,อัศวินฝึกหัด
+HERO_KNIGHT_DESC,Balanced fighter with solid defense.,นักสู้สมดุล ป้องกันได้ดี
+HERO_KNIGHT_PASSIVE_NAME,Iron Bulwark,ปราการเหล็ก
+HERO_KNIGHT_PASSIVE_DESC,"When DEFLECT succeeds while another enemy also uses HEAVY on the same slot, reduce that other enemy's HEAVY damage by 50%.",เมื่อสวนกลับ (DEFLECT) สำเร็จในช่องที่มีศัตรูตัวอื่นชาร์จตีหนักพร้อมกัน ลดดาเมจตีหนักของศัตรูตัวอื่นในช่องนั้นลง 50%
+COMBAT_IRON_BULWARK_TRIGGER,Iron Bulwark -50%!,ปราการเหล็ก -50%!
+UI_BULWARK_TIP,Iron Bulwark: other -50% dmg,ปราการเหล็ก: อีกตัวลดดาเมจ 50%
+UI_RANDOM_COUNTER,Randomly counters 1,สุ่มแก้ทาง 1 ตัว
+UI_STAR_OTHER,{mark} Enemy {n},{mark} ตัวที่ {n}
+LOG_BULWARK,    {text} ({name}),    {text} ({name})
+HERO_ROGUE_NAME,Shadow Rogue,โจรเงา
+HERO_ROGUE_DESC,Fragile but fast. Wins a Clash to empower the next action.,ตัวบางแต่เร็ว ชนะ Clash แล้วท่าถัดไปแรงขึ้น
+HERO_ROGUE_UNLOCK,Clear Floor 5 or unlock in the Shard Tree,ผ่านชั้น 5 หรือปลดในต้นไม้ Shard
+PASSIVE_R_INNATE_NAME,Opportunist,ฉวยจังหวะ
+PASSIVE_R_INNATE_DESC,"After winning a Clash, your next damaging action deals +20%.",หลังชนะ Clash ท่าที่ทำดาเมจครั้งถัดไป +20%
+SKILL_R_ST1_NAME,Venom Dagger,กริชอาบพิษ
+SKILL_R_ST1_DESC,Deal {atk_pct}% ATK and apply {poison} Poison to the front enemy,ดาเมจ {atk_pct}% ATK + พิษ {poison} สแตก ใส่ศัตรูหน้าสุด
+SKILL_R_ST2_NAME,Cross Stab,แทงไขว้
+SKILL_R_ST2_DESC,Hit the front enemy {hits} times for {atk_pct}% ATK each,โจมตีศัตรูหน้าสุด {hits} ครั้ง ครั้งละ {atk_pct}% ATK
+SKILL_R_ST3_NAME,Sidestep,ก้าวหลบ
+SKILL_R_ST3_DESC,Gain {shield} Shield,ได้โล่ {shield}
+SKILL_R_ST4_NAME,Shadow Cut,เฉือนเงา
+SKILL_R_ST4_DESC,Deal {atk_pct}% ATK to the front enemy,ดาเมจ {atk_pct}% ATK ใส่ศัตรูหน้าสุด
+SKILL_ST_1_NAME,Slash,ฟันเฉือน
+SKILL_ST_2_NAME,Shield Riposte,ยกโล่สวน
+SKILL_BASIC_NAME,Basic Strike,ฟันพื้นฐาน
+SKILL_P_A1_NAME,Venom Fang,เขี้ยวพิษ
+SKILL_P_A2_NAME,Multiply Venom,ทวีพิษ
+SKILL_P_A3_NAME,Venom Burst,ระเบิดพิษ
+SKILL_P_P1_NAME,Seeping Venom,พิษซึม
+SKILL_P_P2_NAME,Venomblood,เลือดพิษหล่อเลี้ยง
+SKILL_S_A1_NAME,Iron Wall,กำแพงเหล็ก
+SKILL_S_A2_NAME,Thorn Armor,เกราะหนาม
+SKILL_S_A3_NAME,Shield Bash,ทุบด้วยโล่
+SKILL_S_P1_NAME,Pain Reflected,สะท้อนความเจ็บ
+SKILL_S_P2_NAME,Broken Guard Recovery,เกราะแตกฟื้นพลัง
+SKILL_B_A1_NAME,Armor Break,เจาะเกราะ
+SKILL_B_A2_NAME,Mark Target,หมายหัว
+SKILL_B_A3_NAME,Finishing Slash,ฟันปิดฉาก
+SKILL_B_P1_NAME,Seize the Moment,ฉวยโอกาส
+SKILL_B_P2_NAME,Cornered Prey,ไล่ต้อน
+SKILL_S_A4_NAME,Parrying Shield,โล่ปัดป้อง
+SKILL_S_A5_NAME,Mirror Shield,โล่สะท้อนกลับ
+SKILL_S_P3_NAME,Riposte Plating,เกราะสวนกลับ
+SKILL_P_A4_NAME,Venom Throw,มีดซัดอาบพิษ
+SKILL_P_A5_NAME,Corrosive Miasma,ไอพิษกัดกร่อน
+SKILL_P_P3_NAME,Potent Venom,พิษเข้มข้น
+SKILL_B_A4_NAME,Flash Step,ก้าวประกาย
+SKILL_B_A5_NAME,Lightning Riposte,ฟันสวนสายฟ้า
+SKILL_B_P3_NAME,Killing Tempo,จังหวะสังหาร
+ENEMY_M1_NAME,Stone Slime,สไลม์หิน
+ENEMY_M2_NAME,Skeleton Swordsman,โครงกระดูกนักดาบ
+ENEMY_M3_NAME,Shadow Archer,นักธนูเงา
+ENEMY_M4_NAME,Venom Mage,นักเวทพิษ
+ENEMY_M5_NAME,Heavy Knight,อัศวินเกราะหนัก
+ENEMY_M6_NAME,Hex Shaman,หมอผีคำสาป
+ENEMY_M7_NAME,Shieldbreaker,นักทุบโล่
+ENEMY_M8_NAME,Tower Executioner,เพชฌฆาตหอคอย
+BOSS_A_NAME,Stone Colossus,อัศวินศิลา
+BOSS_B_NAME,Frenzy Viper,จ้าวอสรพิษคลั่ง
+BOSS_C_NAME,Soul Weaver,ผู้ถักวิญญาณ
+BOSS_C_SLOT1,Soul Lash,เส้นวิญญาณ
+BOSS_C_SLOT2,Weaken Curse,สาปอ่อนแรง
+BOSS_C_SLOT3,Soul Ward,ถักเกราะวิญญาณ
+BOSS_C_SLOT4,Venom Curse,สาปพิษ
+BOSS_C_PASSIVE,Grudge Threads,เส้นใยแค้น
+RARITY_STARTER,Starter,เริ่มต้น
+RARITY_COMMON,Common,ทั่วไป
+RARITY_RARE,Rare,หายาก
+ARCH_POISON,Poison,พิษ
+ARCH_SHIELD,Shield,เกราะ
+ARCH_COMBO,Combo,คอมโบ
+META_MT_01_NAME,Quick Hands,มือไวจัดไพ่
+META_MT_02_NAME,Tough Body,ร่างแกร่ง
+META_MT_03_NAME,Boss Glimpse,ส่องช่องบอส
+META_MT_04_NAME,Climber's Purse,ถุงทองนักปีน
+META_MT_05_NAME,Cheap Camp,แคมป์ราคาประหยัด
+META_MT_06_NAME,Rare Archive,คลังสกิลหายาก
+META_MT_07_NAME,Thread Cutter,มีดตัดเส้นใย
+META_MT_08_NAME,Rogue in the Dark,โจรเงาในความมืด
+META_MT_09_NAME,Warm Fire,กองไฟอุ่น
+META_REQUIRES,Requires: {node},ต้องปลดก่อน: {node}
+META_MAXED,Maxed,สูงสุดแล้ว
+META_NOT_ENOUGH,Not enough Shards,Shard ไม่พอ
+META_EARNED,Shards earned: {n},ได้รับ Shard: {n}
+DEMO_END_TITLE,Thanks for playing the Demo!,ขอบคุณที่ลองเล่นเดโม!
+DEMO_END_BODY,"You've reached the end of the free demo. The full game will bring more heroes, floors and bosses.",คุณเล่นจบเดโมฟรีแล้ว เกมฉบับเต็มจะมีฮีโร่ ชั้น และบอสเพิ่มเติม
+DEMO_END_STATS,Runs: {runs} · Bosses defeated: {wins} · Shards: {shards},จำนวนรอบ: {runs} · ชนะบอส: {wins} · Shard: {shards}
+DEMO_WISHLIST,Wishlist on Steam,เพิ่มในรายการที่อยากได้บน Steam
+DEMO_FEEDBACK,Send Feedback,ส่งความเห็น
+DEMO_BACK_TITLE,Back to Title,กลับหน้าหลัก
+SKILL_BASIC_DESC,Deal {atk_pct}% ATK to the front enemy,ดาเมจ {atk_pct}% ATK ใส่ศัตรูหน้าสุด
+SKILL_ST_1_DESC,Deal {atk_pct}% ATK to the front enemy,ดาเมจ {atk_pct}% ATK ใส่ศัตรูหน้าสุด
+SKILL_ST_2_DESC,Gain {shield} Shield,ได้โล่ {shield}
+SKILL_ST_2_WIN,Take only 1/4 of the damage (other counters take half),รับดาเมจแค่ 1 ใน 4 (ท่าสวนอื่นรับครึ่งหนึ่ง)
+SKILL_ST_2_WIN_SHORT,Block 3/4,กันได้ 3 ใน 4
+SKILL_P_A1_DESC,Deal {atk_pct}% ATK and apply {poison} Poison to the front enemy,ดาเมจ {atk_pct}% ATK + พิษ {poison} สแตก ใส่ศัตรูหน้าสุด
+SKILL_P_A1_WIN,{poison} more Poison,พิษเพิ่มอีก {poison} สแตก
+SKILL_P_A1_WIN_SHORT,+{poison} Poison,พิษเพิ่ม +{poison}
+SKILL_P_A2_DESC,"Multiply the front enemy's Poison ×{poison_mult}, then add {poison_add} (max 10). If it has none, apply {poison_if_none}",คูณพิษของศัตรูหน้าสุด ×{poison_mult} แล้วเพิ่มอีก {poison_add} (สูงสุด 10) ถ้าไม่มีพิษ ใส่พิษ {poison_if_none}
+SKILL_P_A3_DESC,"Consume the front enemy's Poison: {damage_per_stack} damage per stack (ignores Shield and DEF). If it has none, deal {fallback_atk_pct}% ATK",ล้างพิษศัตรูหน้าสุด ทำดาเมจ สแตก × {damage_per_stack} (ทะลุโล่และเกราะ) ถ้าไม่มีพิษ โจมตี {fallback_atk_pct}% ATK
+SKILL_P_A3_WIN,Half of the Poison stays after the burst,ระเบิดแล้วพิษยังเหลือครึ่งหนึ่ง
+SKILL_P_A3_WIN_SHORT,Keep half Poison,พิษเหลือครึ่ง
+SKILL_P_P1_DESC,Direct hits on an enemy: {chance_pct}% chance to apply {poison} Poison,เมื่อโจมตีตรงโดนศัตรู: โอกาส {chance_pct}% เพิ่มพิษ {poison} สแตก
+SKILL_P_P2_DESC,When an enemy takes Poison or burst damage: gain {shield} Shield and heal {heal} HP (at most once every {cooldown}s) / On INTERRUPT: heal {interrupt_heal} HP,เมื่อศัตรูเสียดาเมจจากพิษหรือระเบิดพิษ: ได้โล่ {shield} และฟื้น HP {heal} (ไม่เกิน 1 ครั้งต่อ {cooldown} วินาที) / ขัดร่ายสำเร็จ: ฟื้น HP {interrupt_heal}
+SKILL_S_A1_DESC,Gain {shield} Shield,ได้โล่ {shield}
+SKILL_S_A2_DESC,Gain {shield} Shield and {thorns} Thorns for {duration}s,ได้โล่ {shield} และหนาม {thorns} เป็นเวลา {duration} วินาที
+SKILL_S_A2_WIN,Thorns last {thorns_duration_mult}× longer,หนามอยู่นาน {thorns_duration_mult} เท่า
+SKILL_S_A2_WIN_SHORT,Thorns last {thorns_duration_mult}×,หนามนาน {thorns_duration_mult} เท่า
+SKILL_S_A3_DESC,Deal {atk_pct}% ATK + {shield_pct}% of your current Shield to the front enemy (Shield is not spent),ดาเมจ {atk_pct}% ATK + {shield_pct}% ของโล่ปัจจุบัน ใส่ศัตรูหน้าสุด (ไม่เสียโล่)
+SKILL_S_A3_WIN,Enemy is Stunned and skips its next slot,ศัตรูมึนงง ข้ามท่าช่องถัดไป
+SKILL_S_A3_WIN_SHORT,Stun next slot,มึนงง ข้ามช่องถัดไป
+SKILL_S_P1_DESC,When hit directly while Shielded: the attacker takes {reflect},เมื่อถูกโจมตีตรงขณะมีโล่: ผู้โจมตีเสีย {reflect}
+SKILL_S_P2_DESC,When your Shield drops to 0: heal {heal} HP,เมื่อโล่ของฮีโร่ลดจนเหลือ 0: ฟื้น HP {heal}
+SKILL_B_A1_DESC,"Deal {atk_pct}% ATK, then reduce target DEF by {def_down} for {duration}s",ดาเมจ {atk_pct}% ATK แล้วลด DEF เป้าหมาย {def_down} เป็นเวลา {duration} วินาที
+SKILL_B_A1_WIN,DEF reduction ×{def_down_mult},ลด DEF ได้ {def_down_mult} เท่า
+SKILL_B_A1_WIN_SHORT,DEF down ×{def_down_mult},ลด DEF {def_down_mult} เท่า
+SKILL_B_A2_DESC,"Mark the front enemy for {duration}s: the next direct hit on it deals +{bonus_pct}%, then the Mark is gone",หมายหัวศัตรูหน้าสุด {duration} วินาที: การโจมตีตรงครั้งถัดไปใส่เป้านี้ +{bonus_pct}% แล้วเครื่องหมายหาย
+SKILL_B_A2_WIN,The Mark works {mark_uses} times,เครื่องหมายใช้ได้ {mark_uses} ครั้ง
+SKILL_B_A2_WIN_SHORT,Mark ×{mark_uses},หมายหัว {mark_uses} ครั้ง
+SKILL_B_A3_DESC,"Deal {atk_pct}% ATK to the front enemy. +{condition_bonus_pct}% damage if it is Armor Broken or Marked. On kill, heal {kill_heal} HP",ดาเมจ {atk_pct}% ATK ใส่ศัตรูหน้าสุด ถ้าเป้าติดเจาะเกราะหรือหมายหัว ดาเมจเพิ่มอีก {condition_bonus_pct}% ถ้าฆ่าได้ ฟื้น HP {kill_heal}
+SKILL_B_A3_WIN,Reflect {deflect_reflect_debuffed_pct}% if it was already Broken/Marked,สะท้อน {deflect_reflect_debuffed_pct}% ถ้าติดเจาะ/หมายหัวก่อน
+SKILL_B_A3_WIN_SHORT,Reflect if debuffed,สวนแรงถ้าเจาะ/หมายหัว
+SKILL_B_P1_DESC,"Direct hits on Armor Broken or Marked targets: +{flat_bonus} damage / Clash-Chain: after winning a Clash, your next slot deals +{chain_pct}%",โจมตีตรงใส่เป้าที่ติดเจาะเกราะหรือหมายหัว: ดาเมจ +{flat_bonus} / Clash-Chain: ชนะ Clash แล้วช่องถัดไป +{chain_pct}%
+SKILL_B_P2_DESC,When you kill an enemy: your next skill deals +{bonus_pct}% and you heal {kill_heal} HP,เมื่อฆ่าศัตรูได้: สกิลถัดไปดาเมจ +{bonus_pct}% และฟื้น HP {kill_heal}
+SKILL_S_A4_DESC,Gain {shield} Shield and cleanse {cleanse} Poison from yourself,ได้โล่ {shield} และล้างพิษบนตัวคุณ {cleanse} สแตก
+SKILL_S_A4_WIN,Gain {shield} more Shield,ได้โล่เพิ่มอีก {shield}
+SKILL_S_A4_WIN_SHORT,+{shield} Shield,โล่เพิ่ม +{shield}
+SKILL_S_A5_DESC,Gain {shield} Shield,ได้โล่ {shield}
+SKILL_S_A5_WIN,Gain {thorns} Thorns for {thorns_seconds}s,ได้หนาม {thorns} เป็นเวลา {thorns_seconds} วินาที
+SKILL_S_A5_WIN_SHORT,Gain {thorns} Thorns,ได้หนาม {thorns}
+SKILL_S_P3_DESC,After a successful DEFLECT: gain {shield} Shield,เมื่อสวนท่าตีหนักสำเร็จ (DEFLECT): ได้โล่ {shield}
+SKILL_P_A4_DESC,Throw at the REARMOST enemy: deal {atk_pct}% ATK and apply {poison} Poison,ซัดใส่ศัตรูตัวหลังสุด: ดาเมจ {atk_pct}% ATK + พิษ {poison} สแตก
+SKILL_P_A4_WIN,The front enemy also takes {front_atk_pct}% ATK,ตัวหน้าสุดโดนเพิ่มอีก {front_atk_pct}% ATK
+SKILL_P_A4_WIN_SHORT,Front takes {front_atk_pct}%,ตัวหน้าโดน {front_atk_pct}%
+SKILL_P_A5_DESC,Apply {poison} Poison and reduce target DEF by {def_down} for {duration}s,ใส่พิษ {poison} สแตก และลด DEF เป้าหมาย {def_down} เป็นเวลา {duration} วินาที
+SKILL_P_A5_WIN,Reduce DEF by {def_down_add} more,ลด DEF เพิ่มอีก {def_down_add}
+SKILL_P_A5_WIN_SHORT,DEF {def_down_add} lower,ลด DEF อีก {def_down_add}
+SKILL_P_P3_DESC,Poison on enemies fades every {decay_seconds}s instead of every 3s,พิษบนศัตรูลดทุก {decay_seconds} วินาที (ปกติทุก 3 วินาที)
+SKILL_B_A4_DESC,Deal {atk_pct}% ATK to the front enemy and gain {shield} Shield,ดาเมจ {atk_pct}% ATK ใส่ศัตรูหน้าสุด และได้โล่ {shield}
+SKILL_B_A4_WIN,Your next slot is {next_pct}% stronger,ช่องถัดไปแรงขึ้น {next_pct}%
+SKILL_B_A4_WIN_SHORT,Next slot +{next_pct}%,ช่องถัดไป +{next_pct}%
+SKILL_B_A5_DESC,Deal {atk_pct}% ATK to the front enemy,ดาเมจ {atk_pct}% ATK ใส่ศัตรูหน้าสุด
+SKILL_B_A5_WIN,This strike deals +{damage_pct}%,ดาเมจครั้งนี้ +{damage_pct}%
+SKILL_B_A5_WIN_SHORT,Damage +{damage_pct}%,ดาเมจ +{damage_pct}%
+SKILL_B_P3_DESC,After winning a Clash: your next slot is {chain_pct}% stronger (does not stack with Seize the Moment),เมื่อชนะ Clash: ช่องถัดไปแรงขึ้น {chain_pct}% (ไม่ซ้อนกับฉวยโอกาส ใช้ค่าที่สูงกว่า)
+SKILL_R_ST1_WIN,{poison} more Poison,พิษเพิ่มอีก {poison} สแตก
+SKILL_R_ST1_WIN_SHORT,+{poison} Poison,พิษเพิ่ม +{poison}
+SKILL_R_ST2_WIN,Reduce DEF by {def_down} for {def_down_seconds}s,ลด DEF {def_down} เป็นเวลา {def_down_seconds} วินาที
+SKILL_R_ST2_WIN_SHORT,DEF -{def_down},ลด DEF {def_down}
+SKILL_R_ST3_WIN,Reflect {deflect_reflect_pct}% of the enemy's ATK,สะท้อน {deflect_reflect_pct}% ATK ของศัตรู
+SKILL_R_ST3_WIN_SHORT,Reflect {deflect_reflect_pct}%,สะท้อน {deflect_reflect_pct}%
+ENEMY_M1_SIG,Basic attacks,โจมตีปกติ
+ENEMY_M2_SIG,Heavy attack 150% in slot 3,ช่อง 3 โจมตีหนัก 150%
+ENEMY_M3_SIG,"Stands in the back, never stops attacking",ยืนหลัง โจมตีไม่หยุด
+ENEMY_M4_SIG,Casts Poison in slots 2 and 4 (FAST skills interrupt it),ร่ายพิษช่อง 2 และ 4 (ขัดได้ด้วยท่าไว)
+ENEMY_M5_SIG,Starts the fight with 15 Shield,เริ่มไฟต์ด้วยโล่ 15
+ENEMY_M6_SIG,Stands in the back. Curses weaken your next slot (FAST skills interrupt them),ยืนหลัง คำสาปทำให้ช่องถัดไปของคุณเบาลง (ขัดได้ด้วยท่าไว)
+ENEMY_M7_SIG,"Its Heavy attack also destroys half of your Shield, unless you counter it",ตีหนักแล้วทำลายโล่คุณครึ่งหนึ่ง ถ้าสวนได้โล่ไม่ถูกทำลาย
+ENEMY_M8_SIG,"Guards, hits very hard in slot 3, then curses and poisons in slot 4",ตั้งการ์ด ตีหนักมากช่อง 3 แล้วสาปพร้อมพิษช่อง 4
+BOSS_A_SIG,Guards in 2 slots and smashes in slot 3,ตั้งการ์ด 2 ช่อง และทุบหินช่อง 3
+BOSS_B_SIG,"Double bites in slots 1 and 3, drains life, spits Poison and strikes hard",กัดคู่ช่อง 1 และ 3 ดูดเลือด ฉกพิษ และฉกหนัก
+BOSS_C_SIG,Curses in slots 2 and 4. Every curse that lands makes it stronger,ร่ายคำสาปช่อง 2 และ 4 ยิ่งสำเร็จยิ่งแข็งแกร่ง
+BOSS_A_INTEL,"Floor 10 Boss: Stone Colossus
+Thick armor and a stone shield. Hits hard and guards in 2 slots.
+Weak to: Poison (ignores Shield and DEF) and Armor Break.
+Beware: If you only use basic attacks, it hardens even more.
+Tip: Put Poison skills early in the queue, or break its armor before your finisher.","บอสชั้น 10: อัศวินศิลา
+เกราะหนามากและมีโล่หิน ตีหนักและมีช่องตั้งการ์ด 2 ช่อง
+แพ้ทาง: พิษ (ทะลุโล่และเกราะ) และเจาะเกราะ
+ระวัง: ถ้าตีด้วยท่าพื้นฐานอย่างเดียว มันจะเพิ่มเกราะขึ้นอีก
+แนะนำ: วางสกิลแปะพิษไว้ต้นคิว หรือเจาะเกราะก่อนท่าปิดฉาก"
+BOSS_B_INTEL,"Floor 10 Boss: Frenzy Viper
+Bites twice in slots 1 and 3, has a heavy strike, and drains life from the damage it deals.
+Weak to: Shield + Thorns (reflects every bite) and burst combos.
+Beware: Slow builds get drained and the fight drags on.
+Tip: Put Shield/Thorns skills early in the queue, and use Poison to weaken its drain.","บอสชั้น 10: จ้าวอสรพิษคลั่ง
+กัดคู่ในช่อง 1 และ 3 และมีช่องฉกหนัก ดูดเลือดจากดาเมจที่ทำใส่คุณ
+แพ้ทาง: โล่ + หนาม (สะท้อนทุกครั้งที่โดนกัด) และคอมโบระเบิดดาเมจ
+ระวัง: บิลด์ที่ตั้งตัวช้าจะโดนดูดเลือดจนสู้ยืดเยื้อ
+แนะนำ: วางสกิลโล่/หนามไว้ต้นคิว และใช้พิษเพื่อลดการดูดเลือด"
+BOSS_C_INTEL,"Floor 10 Boss: Soul Weaver
+Casts curses in slots 2 and 4. Each curse that lands makes it stronger.
+Weak to: FAST skills that interrupt curses, and Poison cleansing.
+Beware: If several curses succeed, its attack rises permanently.
+Tip: Place FAST skills on slot 2 or 4, and don't let the fight drag on.","บอสชั้น 10: ผู้ถักวิญญาณ
+ร่ายคำสาปในช่อง 2 และ 4 ทุกครั้งที่คำสาปสำเร็จ มันจะแข็งแกร่งขึ้น
+แพ้ทาง: สกิลไว (FAST) ที่ขัดคำสาป และการล้างพิษ
+ระวัง: ถ้าปล่อยให้คำสาปสำเร็จหลายครั้ง พลังโจมตีของมันจะเพิ่มขึ้นถาวร
+แนะนำ: วางสกิล FAST ไว้ตรงช่อง 2 หรือ 4 และอย่าปล่อยให้ไฟต์ยืดเยื้อ"
+SHOP_MAX_HP,Sturdy Heart,หัวใจแกร่ง
+SHOP_ATK,Whetstone,หินลับคม
+SHOP_START_SHIELD,Opening Shield,โล่ตั้งต้น
+SHOP_SKILL_LV2,Lv.2 Skill,สกิล Lv.2
+UI_TEST_MODE,Test Mode,โหมดทดสอบ
+UI_BACK,Back,กลับ
+UI_WIN,Victory!,ชนะ!
+UI_LOSE,Defeat,พ่ายแพ้
+UI_TOP_BAR,Floor {floor}   Gold {gold}   HP {hp} / {max},ชั้น {floor}   ทอง {gold}   HP {hp} / {max}
+UI_DRAFT_HARD,Draft: at least {n} Lv.{level} skill,ดราฟต์: มีสกิล Lv.{level} อย่างน้อย {n} ใบ
+UI_DRAFT_NORMAL,Draft: Lv.{level} skills,ดราฟต์: สกิล Lv.{level}
+UI_CHOOSE_DOOR,Choose a Door: Floor {floor},เลือกประตู ชั้น {floor}
+UI_GOLD_ON_WIN,Gold on win: {n},ทองเมื่อชนะ {n}
+UI_ENTER_DOOR,Enter {door},เข้า{door}
+UI_TAG_OPPONENT,[Front],[ตัวหน้าสุด]
+UI_ENEMY_STATS,HP {hp}  ATK {atk}  DEF {def},HP {hp}  ATK {atk}  DEF {def}
+UI_ENEMY_STATS_SHIELD,HP {hp}  ATK {atk}  DEF {def}  Shield {shield},HP {hp}  ATK {atk}  DEF {def}  โล่ {shield}
+UI_MATCHES,Your queue counters in {n} slots (★),คิวตอนนี้แก้ทางได้ {n} ช่อง (★)
+UI_OPPONENT_FRONT,Frontmost: your skills hit this one first,ตัวหน้าสุด: สกิลตีตัวนี้ก่อน
+UI_OPPONENT_LATER,Counter it and that slot hits it instead,แก้ทางตัวนี้ได้ สกิลช่องนั้นย้ายมาตีตัวนี้
+UI_PREVIEW_CAPTION,"{name}'s queue ({door}, #{n})
+{note}","คิวของ {name} ({door} ตัวที่ {n})
+{note}"
+UI_PICK_REWARD,Choose 1 Reward,เลือกรางวัล 1 อย่าง
+UI_SCOUTED,Hard Door: boss slot {slots} revealed ↑,ประตูยาก: เปิดคิวบอสช่อง {slots} แล้ว ↑
+UI_REROLL_CARDS,Reroll cards ({n} Gold),สุ่มการ์ดใหม่ ({n} ทอง)
+UI_HEAL_NO_CARD,Recover +{n} HP (no card),ฟื้นฟู +{n} HP (ไม่รับการ์ด)
+UI_BLOCKED_REWARD,Slots full: replace or discard,ช่องเต็ม ต้องแทนที่หรือทิ้ง
+UI_TAKE,Take,เลือก
+UI_TYPE_ACTIVE,Active (queue),Active (ช่องคิว)
+UI_TYPE_PASSIVE,Passive (tray),Passive (ถาด Passive)
+UI_LEVEL_UP,Level up {from} → {to},อัปเลเวล {from} → {to}
+UI_LEVEL_NEW,New Lv.{n},ใหม่ Lv.{n}
+UI_LEVEL_GOT,Obtained Lv.{n},ได้แล้ว Lv.{n}
+UI_NO_COUNTER,Counters nothing: place it in any slot,ไม่แก้ทางท่าไหน วางช่องไหนก็ได้
+UI_COUNTER_CARD,"Put it where the enemy uses ""{intent}"":
+{effect}","วางตรงช่องที่ศัตรู ""{intent}"" จะได้:
+{effect}"
+UI_WIN_COMBO,{base} + {extra},{base} + {extra}
+UI_VS_EFFECT,vs {intent} → {effect},เจอ {intent} → {effect}
+UI_CLASH_BASE_SHATTER,Enemy gets no Shield,ศัตรูไม่ได้โล่
+UI_CLASH_BASE_DEFLECT,Take half damage,รับดาเมจครึ่งเดียว
+UI_CLASH_BASE_INTERRUPT,You are not Poisoned,คุณไม่ติดพิษ
+UI_REFLECT_EXTRA,{base} + reflect {pct}%,{base} + สะท้อน {pct}%
+UI_VAL_SHIELD,Shield {n},โล่ {n}
+UI_VAL_POISON,Poison {n},พิษ {n}
+UI_VAL_CURSE,Curse {n}%,สาป {n}%
+UI_VAL_DRAIN,Drain {n},ดูด {n}
+UI_VAL_BREAK_SHIELD,Shield -{n}%,โล่ -{n}%
+UI_MOVE_NAMED,{name} ({effect}),{name} ({effect})
+UI_LEGEND,Match colors in a column = counter:,วางสีเดียวกันให้ตรงช่อง = แก้ทาง:
+UI_ROLE_BEATS,{role} beats {intent},{role} ชนะ {intent}
+UI_CHIP_STUNNED,"Stunned
+skips","มึนงง
+ข้ามท่า"
+UI_DROP_HERE,▼ Place here,▼ วางช่องนี้
+UI_HINT_EDIT,Click 2 slots or drag to reorder the queue  (hover a slot to see its effect),คลิก 2 ช่อง หรือลากวาง เพื่อสลับลำดับคิว  (ชี้ที่ช่องเพื่อดูผลของสกิล)
+UI_HINT_VIEW,Your skills  (hover a slot to see its effect),สกิลที่ถืออยู่  (ชี้ที่ช่องเพื่อดูผลของสกิล)
+UI_NO_TARGET,"{role} {name}: nothing to counter in the visible queue, any slot is fine",{role} {name}: ไม่มีช่องที่แก้ทางได้ในคิวที่เห็น วางช่องไหนก็ได้
+UI_PASSIVE,Passive,Passive
+UI_SLOT_CAPTION,Slot {n} {role},ช่อง {n} {role}
+UI_EMPTY,Empty,ว่าง
+UI_DESC_SLOT,{name}: {desc}  ·  {role},{name}: {desc}  ·  {role}
+UI_DESC_EMPTY,Empty slot uses {name}: {desc}  ·  {role},ช่องว่าง ใช้{name}: {desc}  ·  {role}
+UI_PASSIVE_EMPTY,Empty Passive slot,ช่อง Passive ว่าง
+UI_NAME_DESC,{name}: {desc},{name}: {desc}
+UI_FULL_QUEUE,Queue slots (Active) are full,ช่องคิว (Active) เต็มแล้ว
+UI_FULL_PASSIVE,Passive tray is full,ถาด Passive เต็มแล้ว
+UI_NEW_SKILL,New skill: {name} Lv.{level} — {effects},สกิลใหม่: {name} Lv.{level} — {effects}
+UI_REPLACE_SLOT,"Replace slot {n}: {name} Lv.{level}
+{effects}","แทนที่ช่อง {n}: {name} Lv.{level}
+{effects}"
+UI_CAMP_TITLE,Camp before Floor {floor},แคมป์ก่อนชั้น {floor}
+UI_CAMP_HEADER,{name} — {price} Gold,{name} — {price} ทอง
+UI_CAMP_HEADER_COUNT,{name} — {price} Gold ({used}/{max}),{name} — {price} ทอง ({used}/{max})
+UI_SKILL_MAXED,{name} Lv.{level} (max),{name} Lv.{level} (สูงสุดแล้ว)
+UI_SLOT_UNKNOWN,Slot {n}: ? (not revealed),ช่อง {n}: ? (ยังไม่เปิด)
+UI_SLOT_MOVE,Slot {n}: {move},ช่อง {n}: {move}
+UI_SABOTAGED_LEFT,[Sabotaged] now {move},[ถูกตัดกำลัง] เหลือ {move}
+UI_SABOTAGE_PREVIEW,Becomes {move},ตัดแล้วเหลือ {move}
+UI_SABOTAGE_DONE,All {n} sabotages used,ตัดกำลังครบ {n} ครั้งแล้ว
+UI_NO_GOLD,Not enough Gold,ทองไม่พอ
+UI_HEAL_AMOUNT,Heal +{n} HP,ฟื้น HP +{n}
+UI_HP_FULL,HP is full,HP เต็มแล้ว
+UI_GOLD_LEFT,Gold left: {n},ทองคงเหลือ {n}
+UI_SHOP_HEAL,Free rest: +{n} HP,พักเหนื่อยฟรี: ฟื้น HP +{n}
+UI_SHOP_REROLL,Reroll Lv.2 skills ({n} Gold),สุ่มสกิล Lv.2 ใหม่ ({n} ทอง)
+UI_FX_INTEL,"Boss name, weakness and all 4 slots",เปิดชื่อบอส จุดแพ้ทาง และคิวครบ 4 ช่อง
+UI_FX_MAX_HP,Max HP +{max} and heal {heal} now,Max HP +{max} และฟื้น HP {heal} ทันที
+UI_FX_ATK,ATK +{n} for the run,ATK +{n} ตลอดรอบ
+UI_FX_SHIELD,Start every fight with {n} Shield,เริ่มทุกไฟต์ด้วยโล่ {n}
+UI_BLOCKED_SHOP,Slots full: must replace,ช่องเต็ม ต้องเลือกแทนที่
+UI_BUY,Buy: {n} Gold,ซื้อ {n} ทอง
+UI_BOUGHT,Bought,ซื้อแล้ว
+UI_TOO_POOR,{n} Gold (short),{n} ทอง (ไม่พอ)
+UI_INTEL_NONE,"Floor {floor} boss intel
+Not bought (revealed slots are in the top bar)","ข้อมูลบอสชั้น {floor}
+ยังไม่ได้ซื้อ (ดูช่องที่เปิดแล้วที่แถบบน)"
+UI_BOSS_QUEUE,Boss queue: {queue},คิวบอส: {queue}
+UI_BOSS_PREP_TITLE,Floor {floor} Boss: {name},ชั้น {floor} บอส: {name}
+UI_BOSS_UNKNOWN_NOTE,No boss intel bought: you will learn which boss it is when the fight starts,ไม่ได้ซื้อข้อมูลบอส จะรู้ว่าเป็นตัวไหนเมื่อเริ่มสู้
+UI_FIGHT_BOSS,Fight the Boss,เริ่มสู้กับบอส
+UI_BOSS_PREP_CAPTION,"Boss queue (? = unknown)
+Columns match your queue","คิวบอส (? = ยังไม่รู้)
+ตรงคอลัมน์กับคิวของคุณ"
+UI_BOSS_AT,Floor {floor} Boss: {name},บอสชั้น {floor}: {name}
+UI_RES_FLOOR,Floor reached: {floor} / {last},ไปถึงชั้น: {floor} / {last}
+UI_RES_BOSS,Floor {floor} boss this run: {name},บอสชั้น {floor} ของรอบนี้: {name}
+UI_RES_INTEL,Boss intel: {value},ซื้อข้อมูลบอส: {value}
+UI_YES_BOUGHT,Bought,ซื้อ
+UI_NOT_BOUGHT,Not bought,ไม่ได้ซื้อ
+UI_RES_SLOTS,Boss slots revealed: {open} / {total}   Sabotaged: {cut},ช่องบอสที่เปิด: {open} / {total}   ตัดกำลัง: {cut}
+UI_RES_CLASH,Clashes won: {total}   (SHATTER {shatter} / DEFLECT {deflect} / INTERRUPT {interrupt}),ชนะ Clash: {total}   (SHATTER {shatter} / DEFLECT {deflect} / INTERRUPT {interrupt})
+UI_RES_GOLD,Gold left: {n},ทองคงเหลือ: {n}
+UI_RES_TIME,Active play time: {m} min {s} s,เวลาเล่นจริง: {m} นาที {s} วินาที
+SUMMARY_RUN,Tower Auto-Battler {version} | seed={seed} | result={result} | floor={floor} | time={time} (active {active}) | boss={boss} | hard doors={hard},Tower Auto-Battler {version} | seed={seed} | ผล={result} | ชั้น={floor} | เวลา={time} (เล่นจริง {active}) | บอส={boss} | ประตูยาก={hard}
+SUMMARY_SKILLS,Hero={hero} | Queue={queue} | Passive={passives},ฮีโร่={hero} | คิว={queue} | Passive={passives}
+SUMMARY_CLASH,Clash wins={total} (SHATTER {shatter} / DEFLECT {deflect} / INTERRUPT {interrupt}) | boss slots revealed={open}/{slots} | sabotaged={cut},Clash ชนะ={total} (SHATTER {shatter} / DEFLECT {deflect} / INTERRUPT {interrupt}) | ช่องบอสเปิด={open}/{slots} | ตัดกำลัง={cut}
+SUMMARY_CAMP,Boss intel={intel} | Camp: upgrades={upgrades} heals={heals},ข้อมูลบอส={intel} | แคมป์: อัปเกรด={upgrades} ฟื้นฟู={heals}
+SUMMARY_WON,win,ชนะ
+SUMMARY_LOST,loss,แพ้
+UI_HP_LEFT,Time {time} s   HP left {hp},เวลา {time} วิ   HP เหลือ {hp}
+UI_SECONDS,{time} s,{time} วิ
+UI_NEXT_BEAT,Next beat: slot {n},จังหวะถัดไป: ช่อง {n}
+UI_ENEMY_CAPTION,"Front: {name}
+Enemy queue (yellow = next beat)","ตัวหน้าสุด: {name}
+คิวศัตรู (กรอบเหลือง = จังหวะถัดไป)"
+UI_SPEED,Speed {n}x (Space),ความเร็ว {n}x (Space)
+UI_FRENZY,Enraged! Damage +{n}%,คลั่ง! ดาเมจ +{n}%
+LOG_FRENZY,Enraged! All damage +{n}%,คลั่ง! ดาเมจทุกฝ่าย +{n}%
+LOG_START_SHIELD,Opening Shield: the hero gains {n} Shield,โล่ตั้งต้น: ฮีโร่ได้โล่ {n}
+LOG_CAST,Hero casts {name} Lv.{level} (slot {slot}),ฮีโร่ร่าย {name} Lv.{level} (ช่อง {slot})
+LOG_CLASH,Clash won! {clash} on {name} (slot {slot}) → {effect},ชนะ Clash! {clash} ใส่ {name} (ช่อง {slot}) → {effect}
+LOG_ENEMY_USES,{name} uses {move},{name} ใช้ {move}
+LOG_SKIP_STUNNED,{name} is Stunned and skips the beat,{name} มึนงง ข้ามจังหวะ
+LOG_SKIP_SHATTER,"{name}'s guard is shattered, no action",{name} โดนทุบโล่แตก ไม่ได้ใช้ท่า
+LOG_SKIP_INTERRUPT,"{name} is interrupted, no action",{name} ถูกขัดร่าย ไม่ได้ใช้ท่า
+LOG_HARDENED,"{name} hardens, DEF +{n} (never Poisoned or Armor Broken)",{name} เกราะแข็งขึ้น DEF +{n} (ไม่เคยติดพิษหรือโดนเจาะเกราะ)
+LOG_DRAIN,{name} drains life,{name} ดูดเลือด
+LOG_DRAIN_HALVED,{name} drains life (halved by Poison),{name} ดูดเลือด (ลดครึ่งเพราะติดพิษ)
+UI_FLOAT_SHIELD,Shield -{n},โล่ -{n}
+UI_FLOAT_BOTH,-{hp} (Shield -{n}),-{hp} (โล่ -{n})
+LOG_DMG,    {name} loses {hp} HP,    {name} เสีย HP {hp}
+LOG_DMG_FROM,    {name} loses {hp} HP to {source},    {name} เสีย HP {hp} จาก{source}
+LOG_DMG_BLOCKED,    {name} loses {hp} HP (Shield took {absorbed}),    {name} เสีย HP {hp} (โล่รับ {absorbed})
+LOG_DMG_FROM_BLOCKED,    {name} loses {hp} HP to {source} (Shield took {absorbed}),    {name} เสีย HP {hp} จาก{source} (โล่รับ {absorbed})
+UI_SRC_POISON,Poison,พิษ
+UI_SRC_BURST,Venom burst,ระเบิดพิษ
+UI_SRC_THORNS,Thorns,หนาม
+UI_SRC_REFLECT,reflection,สะท้อน
+UI_SRC_CLASH,the Clash bonus,โบนัส Clash
+UI_SRC_DEFLECT,the Deflect counter,สะท้อนสวน
+UI_SRC_DRAIN,Drain,ดูดวิญญาณ
+UI_FLOAT_CRIT,Crit!,คริ!
+LOG_CRIT,    Critical hit!,    คริติคอล!
+LOG_POISONED,    {name} Poison +{n} (total {total}),    {name} ติดพิษ +{n} (รวม {total})
+LOG_CLEANSED,    {name} cleanses {n} Poison (left {total}),    {name} ล้างพิษ {n} สแตก (เหลือ {total})
+LOG_SHIELD_GAIN,    {name} gains {n} Shield,    {name} ได้โล่ +{n}
+LOG_SHIELD_CRUSHED,    {name}: {n} Shield destroyed,    {name} ถูกทำลายโล่ {n}
+LOG_SHIELD_BROKEN,    {name}'s Shield breaks,    โล่ของ {name} แตก
+LOG_HEAL,    {name} heals {n} HP,    {name} ฟื้น HP {n}
+LOG_STATUS,    {name}: {status} {value},    {name}: {status} {value}
+LOG_DIED,{name} dies,{name} ตาย
+LOG_PASSIVE,    Passive: {name},    Passive: {name}
+LOG_THREADS,    {name}: Grudge Threads {n}/{need},    {name}: เส้นใยแค้น {n}/{need}
+LOG_GRUDGE,{name}'s Grudge Threads tighten: ATK +{n},{name} เส้นใยแค้นครบ ATK +{n}
+LOG_HERO_WON,The hero wins,ฮีโร่ชนะ
+LOG_HERO_LOST,The hero falls,ฮีโร่พ่ายแพ้
+UI_DEAD,Dead,ตายแล้ว
+UI_ST_STUNNED,Stunned (skips next beat),มึนงง (ข้ามจังหวะหน้า)
+UI_ST_HARDENED,Hardened DEF +{n},เกราะแข็ง DEF +{n}
+UI_ST_POISON,Poison {n} (fades in {t}s),พิษ {n} (ลดใน {t} วิ)
+UI_ST_WEAKENED,Weakened (damage -{n}%),อ่อนแรง (ดาเมจ -{n}%)
+UI_ST_THORNS,Thorns {n} ({t}s),หนาม {n} ({t} วิ)
+UI_ST_BROKEN,Armor Break {n} ({t}s),เจาะเกราะ {n} ({t} วิ)
+UI_ST_MARK,Marked +{n}% ({t}s),หมายหัว +{n}% ({t} วิ)
+UI_ST_CURSE,Cursed: next slot -{n}%,คำสาป: ช่องถัดไป -{n}%
+UI_ST_THREADS,Grudge Threads {n}/{need},เส้นใยแค้น {n}/{need}
+UI_SHIELD_VALUE,Shield {n},โล่ {n}
+META_MT_01_DESC,The first draft Reroll on each draft screen is free.,Reroll ดราฟต์ครั้งแรกของทุกหน้าฟรี
+META_MT_02_DESC,+5 Max HP per level (max +10).,Max HP +5 ต่อระดับ (สูงสุด +10)
+META_MT_03_DESC,Start each run with 1 boss slot revealed.,เริ่มรอบโดยเปิดช่องบอส 1 ช่อง
+META_MT_04_DESC,Start each run with +8 Gold per level (max +16).,เริ่มรอบด้วยทองเพิ่ม +8 ต่อระดับ (สูงสุด +16)
+META_MT_05_DESC,Camp items cost 20% less.,ของในแคมป์ถูกลง 20%
+META_MT_06_DESC,Add 3 Rare skills to the draft and shop pool.,เพิ่มสกิลหายาก 3 ใบเข้าสู่การสุ่ม
+META_MT_07_DESC,One free boss-slot Sabotage at the Camp.,ตัดกำลังช่องบอสฟรี 1 ครั้งที่แคมป์
+META_MT_08_DESC,Unlock the Shadow Rogue hero.,ปลดล็อกฮีโร่ โจรเงา
+META_MT_09_DESC,Camp healing +5% per level.,ฟื้นฟูที่แคมป์เพิ่ม +5% ต่อระดับ
+UI_REROLL_FREE,Reroll cards (Free),สุ่มการ์ดใหม่ (ฟรี)
+UI_CAMP_HEADER_FREE,{name} — Free ({used}/{max}),{name} — ฟรี ({used}/{max})
+UI_HERO_STATS,HP {hp} · ATK {atk} · DEF {def} · Crit {crit}%,HP {hp} · ATK {atk} · DEF {def} · คริ {crit}%
+UI_INNATE,{name}: {effect},{name}: {effect}
+UI_STARTER,{n}. {role} {name}: {effect},{n}. {role} {name}: {effect}
+UI_STARTER_EMPTY,{n}. Empty (basic attack),{n}. ว่าง (โจมตีพื้นฐาน)
+UI_PICK_HERO,Start with this hero,เริ่มด้วยฮีโร่นี้
+UI_NODE_BUY,Unlock ({cost} Shards),ปลดล็อก ({cost} Shard)
+UI_GIVE_UP,Give Up,ยอมแพ้
+UI_GIVE_UP_CONFIRM,Press again,กดอีกครั้ง
+UI_GAIN_TOTAL,Shards earned: {n}   (you have {have}),ได้รับ Shard: {n}   (มีทั้งหมด {have})
+UI_GAIN_FLOORS,floors: {n},ผ่านชั้น: {n}
+UI_GAIN_REACH_BOSS,reached boss: {n},ถึงบอส: {n}
+UI_GAIN_BOSS_WIN,boss defeated: {n},ชนะบอส: {n}
+UI_GAIN_FIRST_SHOP,first time at Floor 5: {n},ถึงชั้น 5 ครั้งแรก: {n}
+UI_GAIN_FIRST_BOSS,first win vs this boss: {n},ชนะบอสตัวนี้ครั้งแรก: {n}
+UI_ROGUE_UNLOCKED,New hero unlocked: Shadow Rogue!,ปลดล็อกฮีโร่ใหม่: โจรเงา!
